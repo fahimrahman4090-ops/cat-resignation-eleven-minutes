@@ -11,6 +11,13 @@
 
 > Effective immediately, I resign: dinner was 11 minutes late, my litter was judged, and you petted me twice without an appointment. — Management
 
+## Why it works
+
+Corporate register, pet grievances, escalating in threes: a dinner
+eleven minutes late, a judged litter tray, and finally the
+unforgivable offence — two pettings without an appointment — signed
+off by "Management", as if the cat outranked the whole household.
+
 ## Run it
 
 ```sh
@@ -18,8 +25,10 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-The program writes the entry above, exactly as shown, to `/output/entry.txt`
-(143 characters; gate limit 200).
+The program validates the entry against the bounty gate (one line,
+22 of 25 words, 143 of 200 characters), writes it exactly as shown
+to `/output/entry.txt`, then reads the file back and compares it
+byte for byte before exiting.
 
 ---
 
